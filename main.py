@@ -9,7 +9,7 @@ import os
 
 DIRECTION = "Bitcoin bounces to $48,500 by Sunday"
 REASON = "oversold after a 13% flush, shorts cover into the weekend"
-CAVEAT = "then fades; $46,000 was capitulation, not a trend"
+CAVEAT = "then fades; $46,000 was capitulation, not a trend."
 
 SEP = " \u2014 "  # em dash with spaces, as the competition's one-liner style
 
